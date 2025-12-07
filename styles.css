@@ -1,0 +1,44 @@
+.block-container {
+    padding-top: 2rem !important;
+    padding-bottom: 1rem !important;
+    max-width: 800px;
+}
+
+h1 {
+    font-size: 2.2rem !important;
+    margin-bottom: 0.5rem !important;
+    text-align: center;
+}
+
+.user-msg, .bot-msg {
+    font-size: 1.25rem !important;
+    padding: 16px 20px;
+    border-radius: 20px;
+    margin: 12px 0;
+    max-width: 75%;
+    line-height: 1.5;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.user-msg {
+    background: #d4edda;
+    color: #155724;
+    margin-left: auto;
+    border-bottom-right-radius: 6px;
+}
+
+.bot-msg {
+    background: #e3f2fd;
+    color: #1e88e5;
+    margin-right: auto;
+    border-bottom-left-radius: 6px;
+}
+
+.label-you { color: #0b5e07; font-weight: 600; }
+.label-bot { color: #1565c0; font-weight: 600; }
+
+.time-stamp {
+    font-size: 0.9rem;
+    color: #777;
+    text-align: right;
+}
